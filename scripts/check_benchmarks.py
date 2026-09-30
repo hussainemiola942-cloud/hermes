@@ -14,6 +14,8 @@ import sys
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def parse_args():
     parser = argparse.ArgumentParser(
         description="Run and check contract benchmarks against regression thresholds."
